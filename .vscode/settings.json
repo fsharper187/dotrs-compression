@@ -1,0 +1,14 @@
+{
+  // 文字コード：UTF-8（BOMなし）に固定（※BOMありにする場合は "utf8bom"）
+  "files.encoding": "utf8",
+  // 改行コード：LF（\n）に固定（Rust標準フォーマッタ rustfmt の出力と一致させるため）
+  "files.eol": "\n",
+  // 自動書式：ファイル保存時に自動整形を実行
+  "editor.formatOnSave": true,
+  // Rust ファイル用のフォーマッタを rust-analyzer（rustfmt）に固定
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer"
+  },
+  // #![no_std] バイナリに対して標準テスト用の std チェックを走らせない
+  "rust-analyzer.check.allTargets": false
+}
