@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dotrs-compression",
+    "tests/runner",
+    "tests/suite",
+]
+default-members = [
+    "crates/dotrs-compression",
+    "tests/suite",
+]
+
+[profile.dev]
+panic = "abort"
+debug = false
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"

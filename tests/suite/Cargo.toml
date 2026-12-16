@@ -1,0 +1,13 @@
+[package]
+name = "dotrs-compression-test-suite"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "dotrs-compression-test-suite"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+dotrs = { path = "../../../dotrs/crates/dotrs", default-features = false, features = ["standalone-runtime", "fs", "encoding", "net"] }
+dotrs-compression = { path = "../../crates/dotrs-compression", features = ["http"] }
